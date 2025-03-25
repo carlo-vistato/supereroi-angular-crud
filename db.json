@@ -1,0 +1,52 @@
+{
+  "supereroi": [
+    {
+      "id": 1,
+      "nome": "Batman",
+      "poteri": [
+        "denaro"
+      ]
+    },
+    {
+      "id": 2,
+      "nome": "Spiderman",
+      "poteri": [
+        "forza",
+        "velocita",
+        "udito",
+        "volo"
+      ]
+    },
+    {
+      "id": 3,
+      "nome": "Superman",
+      "poteri": [
+        "ragnatela",
+        "forza"
+      ]
+    },
+    {
+      "id": 4,
+      "nome": "Hulk",
+      "poteri": [
+        "forza"
+      ]
+    },
+    {
+      "nome": "",
+      "poteri": [
+        "",
+        ""
+      ],
+      "id": 5
+    },
+    {
+      "nome": "Wonder woman",
+      "poteri": [
+        "forza",
+        "intelligenza"
+      ],
+      "id": 6
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+<h3>Lista Supereroi:</h3>
+<div class="list-group">
+    @for (s of supereroi; track $index) {
+        <a class="list-group-item list-group-item-action" style="cursor: pointer;" routerLink="/{{s.id}}">
+            <p>{{s.nome}}</p>
+            <span><b>Poteri: </b>{{s.poteri.join(', ')}}</span>
+        </a>
+    }
+  </div>

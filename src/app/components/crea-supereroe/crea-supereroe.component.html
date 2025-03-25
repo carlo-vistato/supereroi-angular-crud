@@ -1,0 +1,17 @@
+<form [formGroup]="form" (ngSubmit)="addSupereroe()" class="d-flex flex-column gap-3">
+    <div class="form-group">
+        <label for="nome">Nome</label>
+        <input type="text" class="form-control" formControlName="nome">
+    </div>
+    <div class="form-group">
+        <label for="poteri">Poteri</label>
+        <button type="button" class="btn btn-primary ms-3" (click)="addPotere()">Aggiungi Potere</button>
+        <div formArrayName="poteri">
+            <div *ngFor="let potere of getPoteriControls(); let i = index" class="d-flex align-items-center gap-3 mt-2">
+                <input type="text" [formControlName]="i" class="form-control">
+                <button type="button" class="btn btn-danger ms-3" (click)="removePotere(i)">-</button>
+            </div>
+        </div>
+    </div>
+    <button type="submit" class="btn btn-primary" [disabled]="form.invalid">Salva</button>
+</form>
